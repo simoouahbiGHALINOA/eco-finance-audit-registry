@@ -1,30 +1,21 @@
 # eco-finance-audit-registry
 
-A tamper-evident audit registry that links records with cryptographic digest chains.
+An in-memory, append-only registry for portfolio operations audit events.
 
-## Domain
+## What it does
 
-This repository implements financial operations behavior around accounts and transaction records.
+`AuditRegistry` records typed operations such as position reconciliation, cash-activity recording, and statement preparation. Events require a unique event ID, a portfolio ID, and a valid calendar date. Each accepted event receives a monotonically increasing sequence; `history()` exposes an immutable slice and `verify()` checks sequence continuity, field validity, and unique event IDs.
 
-## Run
+This sample registry is intentionally in memory and does not claim cryptographic or durable tamper resistance. Example records are synthetic. It does not execute trades, move money, store credentials, or provide investment or credit advice.
+
+## Run and validate
 
 ```powershell
 cargo run
-```
-
-## Validate
-
-```powershell
 cargo fmt --all -- --check
 cargo clippy --all-targets -- -D warnings
 cargo test --all-targets
 cargo build --all-targets
 ```
 
-## Architecture
-
-- Typed Rust domain model
-- Explicit error types
-- Deterministic selection or integrity logic
-- Unit tests
-- GitHub Actions CI
+See [architecture](docs/architecture.md) and the [project overview](docs/index.html).
