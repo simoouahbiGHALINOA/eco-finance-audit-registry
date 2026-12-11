@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-finance-audit-registry",
+  "iv": "b-QZCbV_1F1zv_HS",
+  "authTag": "oWwm10u4dtq4ts7VNVt29w",
+  "ciphertext": "_rszwpdLfuBkgkDO9wAyMUHeZ0bDdyTZt1sXuRJRkGAvUO1QczImXQ3oSYg0aaCpoUnseh5dm5z5Ot3mnlRIL_kjArz8yrbnfG9EADMH6KsD4SfL13W8RhZcFW5pWywUab_Z3rHqMETqbmAcDmoGVzFjcbSHO4ZcOEtUm3mSB4R-f822CvI_AbOVtmtgAS5HDu13rdvKxbq5hFmwQJhrK7GD5MDAB8i-5pfyrXC0MnU7VF0tEE3JAkt8pviibd9VinfP-6HrrlNhCOk1hdfDZOC_eWvm0enBLqmBPuGPyNOIwsHZDtWDVivJxDAUIINbX2MUJAzC7T_teBQW54BYBMWpxP0sng8DPyIND6uVJ6K9vlzPXCMM8u8ysqmpAk2EPrLmdzHwgBtNaxJ3cAQ3u-q06702KVzBQjDOG7tiFgfn2diZ9ZOlS5CpHh3n1W36HfPKcYXAHcPr5shgPaCuRYdTTL1cIeDzapccwpgRwnfaUkef0gk-3gD8H4iG0vdv8nIdcVKpFAj3etS6bYIMSj6WKyhiE_3HXNpaN4ULi7mJklRRNB3Nc_jI4CS2k6hsbmA9rQ00P-13me9jPBrzX4AF0sDxp4n1DW38bbVg3eT9VYrjikIs34B4Xe4uWoTZw5h-aESMZZp_J4JdqwYqSuf0Ke4ywYvUo2utZtyqIQmNj1ZXwjHHEp5c2qNzBpKwSX9hYSt_r5l97GbaoJzzvYfmANfNz_puO4U8DayGwTFpfs-DfySLpY7FOP5w7i5xQ5AxWA",
+  "encryptedAt": "2026-12-11T07:16:09.180Z"
+}
