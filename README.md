@@ -73,3 +73,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-finance-audit-registry) | [README](https://github.com/simoouahbiGHALINOA/eco-finance-audit-registry#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-finance-audit-registry/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Finance Audit Registry** - Validated immutable portfolio-operations records with deterministic integrity chain.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-finance-audit-registry/](https://simoouahbighalinoa.github.io/eco-finance-audit-registry/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
