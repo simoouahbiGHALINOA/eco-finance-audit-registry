@@ -1,5 +1,5 @@
 {
-  "name": "eco-finance-audit-registry",
+  "name": "@eco/finance-audit-registry",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
